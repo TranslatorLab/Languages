@@ -28,3 +28,7 @@ Run `python build.py` with Python 3.10 or later. No packages or credentials are 
 A maintainer reviews the text, builds the JSON and signs a release index separately. A pull request cannot publish a translation directly. The client reads [the signed index](https://github.com/TranslatorLab/Languages/releases/latest/download/languages.json), then fetches the selected locale and the compact menu dictionary from the matching release. The app verifies the signature and file hashes before replacing its offline cache.
 
 Only translation resources and the validation tool are maintained here. [Client update notes](https://github.com/TranslatorLab/Updates/releases) are published separately.
+
+## Code license
+
+Copyright TranslatorLAB contributors. The original build.py is licensed under [GPL-3.0-only](LICENSE), without warranty. Mark modified versions and provide the corresponding source when redistributing as required by the license. This grant does not cover third-party models, data or branding. Forks may identify their origin without implying official endorsement.
