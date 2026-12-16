@@ -361,5 +361,8 @@
   "Export complete. Check the report in the package and review untranslated text.": "Экспорт аяқталды. Бумадағы есеп пен аударылмаған мәтінді тексеріңіз.",
   "Stop translation before creating a language pack.": "Тіл бумасын жасамас бұрын аударманы тоқтатыңыз.",
   "The new developer tool translates Ren’Py templates, RPG Maker projects, and Unity and Godot localization tables.": "Жаңа әзірлеуші құралдарымен Ren’Py үлгілерін, RPG Maker жобаларын, Unity және Godot тіл кестелерін аударуға болады.",
-  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "Жергілікті модельді немесе өз API-іңізді таңдаңыз. Экспорт бастапқы жобаны өзгертпейді."
+  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "Жергілікті модельді немесе өз API-іңізді таңдаңыз. Экспорт бастапқы жобаны өзгертпейді.",
+  "Choose the Ren’Py project folder containing game. Check the ZIP on a copy of the same version.": "Ішінде game қалтасы бар Ren’Py жобасының қалтасын таңдаңыз. ZIP файлын сол нұсқаның көшірмесінде тексеріңіз.",
+  "You can now create a standalone language pack directly from a Ren’Py project.": "Енді Ren’Py жобасынан тікелей дербес тіл бумасын жасауға болады.",
+  "Press Ctrl + Shift + L in the game to switch between the installed TranslatorLAB languages and the original.": "Ойында орнатылған TranslatorLAB тілдері мен бастапқы тіл арасында ауысу үшін Ctrl + Shift + L пернелерін басыңыз."
 }

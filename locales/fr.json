@@ -361,5 +361,8 @@
   "Export complete. Check the report in the package and review untranslated text.": "Export terminé. Vérifiez le rapport inclus et les textes non traduits.",
   "Stop translation before creating a language pack.": "Arrêtez la traduction avant de créer un pack de langue.",
   "The new developer tool translates Ren’Py templates, RPG Maker projects, and Unity and Godot localization tables.": "Le nouvel outil de développement traduit les modèles Ren’Py, les projets RPG Maker et les tables de langues Unity et Godot.",
-  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "Utilisez un modèle local ou votre propre API. L’export préserve le projet original."
+  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "Utilisez un modèle local ou votre propre API. L’export préserve le projet original.",
+  "Choose the Ren’Py project folder containing game. Check the ZIP on a copy of the same version.": "Choisissez le dossier du projet Ren’Py contenant le sous-dossier game. Testez le ZIP sur une copie de la même version du jeu.",
+  "You can now create a standalone language pack directly from a Ren’Py project.": "Vous pouvez désormais créer un pack de langue autonome directement à partir d’un projet Ren’Py.",
+  "Press Ctrl + Shift + L in the game to switch between the installed TranslatorLAB languages and the original.": "Dans le jeu, appuyez sur Ctrl + Shift + L pour passer d’une langue TranslatorLAB installée à une autre ou revenir à la langue d’origine."
 }

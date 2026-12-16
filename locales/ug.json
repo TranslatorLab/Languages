@@ -361,5 +361,8 @@
   "Export complete. Check the report in the package and review untranslated text.": "چىقىرىش تامام. بولاق ئىچىدىكى دوكلات ۋە تەرجىمە قىلىنمىغان مەزمۇننى تەكشۈرۈڭ.",
   "Stop translation before creating a language pack.": "تىل بولىقى ياساشتىن بۇرۇن تەرجىمىنى توختىتىڭ.",
   "The new developer tool translates Ren’Py templates, RPG Maker projects, and Unity and Godot localization tables.": "يېڭى ئاچقۇچىلار قورالىدا Ren’Py قېلىپلىرى، RPG Maker قۇرۇلۇشلىرى ۋە Unity بىلەن Godot نىڭ تىل جەدۋەللىرىنى تەرجىمە قىلغىلى بولىدۇ.",
-  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "يەرلىك مودېل ياكى ئۆزىڭىزنىڭ API سىنى تاللىسىڭىز بولىدۇ. چىقىرىش ئەسلى قۇرۇلۇشنى ئۆزگەرتمەيدۇ."
+  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "يەرلىك مودېل ياكى ئۆزىڭىزنىڭ API سىنى تاللىسىڭىز بولىدۇ. چىقىرىش ئەسلى قۇرۇلۇشنى ئۆزگەرتمەيدۇ.",
+  "Choose the Ren’Py project folder containing game. Check the ZIP on a copy of the same version.": "ئىچىدە game قىسقۇچى بار Ren’Py قۇرۇلۇش قىسقۇچىنى تاللاڭ. ZIP نى ئوخشاش نەشردىكى ئويۇننىڭ كۆپەيتىلگەن نۇسخىسىدا سىناڭ.",
+  "You can now create a standalone language pack directly from a Ren’Py project.": "ئەمدى Ren’Py قۇرۇلۇشىدىن بىۋاسىتە مۇستەقىل تىل بولىقى ياسىيالايسىز.",
+  "Press Ctrl + Shift + L in the game to switch between the installed TranslatorLAB languages and the original.": "ئويۇندا Ctrl + Shift + L نى بېسىپ، ئورنىتىلغان TranslatorLAB تىللىرى بىلەن ئەسلى تىل ئارىسىدا ئالماشتۇرالايسىز."
 }

@@ -361,5 +361,8 @@
   "Export complete. Check the report in the package and review untranslated text.": "রপ্তানি সম্পন্ন। প্যাকের রিপোর্ট ও অনুবাদ না হওয়া বিষয়বস্তু দেখুন।",
   "Stop translation before creating a language pack.": "ভাষা প্যাক তৈরির আগে অনুবাদ থামান।",
   "The new developer tool translates Ren’Py templates, RPG Maker projects, and Unity and Godot localization tables.": "নতুন ডেভেলপার টুলে Ren’Py টেমপ্লেট, RPG Maker প্রকল্প এবং Unity ও Godot-এর ভাষার টেবিল অনুবাদ করা যায়।",
-  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "স্থানীয় মডেল বা নিজের API বাছুন। রপ্তানিতে মূল প্রকল্প বদলাবে না।"
+  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "স্থানীয় মডেল বা নিজের API বাছুন। রপ্তানিতে মূল প্রকল্প বদলাবে না।",
+  "Choose the Ren’Py project folder containing game. Check the ZIP on a copy of the same version.": "Ren’Py প্রকল্পের যে ফোল্ডারে game ফোল্ডার আছে সেটি বাছুন। একই সংস্করণের কপিতে ZIP পরীক্ষা করুন।",
+  "You can now create a standalone language pack directly from a Ren’Py project.": "এখন সরাসরি Ren’Py প্রকল্প থেকে স্বতন্ত্র ভাষা প্যাক তৈরি করতে পারেন।",
+  "Press Ctrl + Shift + L in the game to switch between the installed TranslatorLAB languages and the original.": "গেমে TranslatorLAB-এর ইনস্টল করা ভাষাগুলো ও মূল ভাষার মধ্যে বদলাতে Ctrl + Shift + L চাপুন।"
 }

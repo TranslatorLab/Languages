@@ -361,5 +361,8 @@
   "Export complete. Check the report in the package and review untranslated text.": "ఎగుమతి పూర్తయింది. ప్యాక్‌లోని నివేదిక, అనువాదం కాని విషయాలు తనిఖీ చేయండి.",
   "Stop translation before creating a language pack.": "భాషా ప్యాక్ సృష్టించే ముందు అనువాదం ఆపండి.",
   "The new developer tool translates Ren’Py templates, RPG Maker projects, and Unity and Godot localization tables.": "కొత్త డెవలపర్ సాధనాలతో Ren’Py టెంప్లేట్లు, RPG Maker ప్రాజెక్టులు, Unity మరియు Godot భాషా పట్టికలను అనువదించవచ్చు.",
-  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "స్థానిక మోడల్ లేదా మీ API ఎంచుకోవచ్చు. ఎగుమతి అసలు ప్రాజెక్ట్‌ను మార్చదు."
+  "Choose a local model or your own API. Exporting leaves your original project unchanged.": "స్థానిక మోడల్ లేదా మీ API ఎంచుకోవచ్చు. ఎగుమతి అసలు ప్రాజెక్ట్‌ను మార్చదు.",
+  "Choose the Ren’Py project folder containing game. Check the ZIP on a copy of the same version.": "game ఫోల్డర్ ఉన్న Ren’Py ప్రాజెక్ట్ ఫోల్డర్‌ను ఎంచుకోండి. అదే వెర్షన్ కాపీలో ZIP ఫైల్‌ను పరీక్షించండి.",
+  "You can now create a standalone language pack directly from a Ren’Py project.": "ఇప్పుడు Ren’Py ప్రాజెక్ట్ నుంచి నేరుగా స్వతంత్ర భాషా ప్యాక్‌ను సృష్టించవచ్చు.",
+  "Press Ctrl + Shift + L in the game to switch between the installed TranslatorLAB languages and the original.": "ఆటలో ఇన్‌స్టాల్ చేసిన TranslatorLAB భాషలకు, మూల భాషకు మధ్య మారడానికి Ctrl + Shift + L నొక్కండి."
 }
