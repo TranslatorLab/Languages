@@ -344,5 +344,10 @@
   "Open Help → Update news to browse recent changes in your interface language.": "",
   "Check whether your model is installed, see download speed, and pause or resume a download.": "",
   "Try a compatible GGUF model before switching. Your original model stays available.": "",
-  "The HY model downloads on first use (about 1.13 GB). After that, you can translate offline.": ""
+  "The HY model downloads on first use (about 1.13 GB). After that, you can translate offline.": "",
+  "Request limit for this session": "Limitasyon sa mga kahilingan sa session na ito",
+  "Use this API for this session. Game text, including background translations, will be sent to the address above and may incur charges. The key is not saved.": "Sa paglalaro lang na ito gagamitin ang API. Ipapadala sa address sa itaas ang teksto ng laro, kasama ang paunang isinasalin sa background. Maaaring may bayad. Hindi ise-save ang key.",
+  "Verify model": "Beripikahin ang modelo",
+  "Browse reviewed models in settings. Existing models do not need another download.": "Tingnan sa mga setting ang mga modelong nasuri na. Hindi kailangang i-download muli ang mga modelong mayroon ka na.",
+  "Optionally use a compatible API for one game session. Charges may apply. Regular launches still translate locally.": "Puwede kang gumamit ng katugmang API para magsalin sa paglalaro lang na ito. Maaaring may bayad. Kapag binuksan ang laro gaya ng dati, sa device pa rin isasagawa ang pagsasalin."
 }

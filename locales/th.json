@@ -344,5 +344,10 @@
   "Open Help → Update news to browse recent changes in your interface language.": "",
   "Check whether your model is installed, see download speed, and pause or resume a download.": "",
   "Try a compatible GGUF model before switching. Your original model stays available.": "",
-  "The HY model downloads on first use (about 1.13 GB). After that, you can translate offline.": ""
+  "The HY model downloads on first use (about 1.13 GB). After that, you can translate offline.": "",
+  "Request limit for this session": "จำนวนคำขอสูงสุดในครั้งนี้",
+  "Use this API for this session. Game text, including background translations, will be sent to the address above and may incur charges. The key is not saved.": "ใช้ API นี้เฉพาะการเล่นครั้งนี้ ข้อความในเกมรวมถึงส่วนที่แปลล่วงหน้าในเบื้องหลังจะถูกส่งไปยังที่อยู่ด้านบน และอาจมีค่าใช้จ่าย ระบบจะไม่บันทึกคีย์",
+  "Verify model": "ตรวจสอบโมเดล",
+  "Browse reviewed models in settings. Existing models do not need another download.": "ดูโมเดลที่ผ่านการตรวจสอบในหน้าการตั้งค่า ไม่ต้องดาวน์โหลดโมเดลที่มีอยู่แล้วซ้ำ",
+  "Optionally use a compatible API for one game session. Charges may apply. Regular launches still translate locally.": "เลือกใช้ API ที่เข้ากันได้เพื่อแปลเฉพาะการเล่นครั้งนี้ได้ ซึ่งอาจมีค่าใช้จ่าย หากเปิดเกมตามปกติ แอปยังคงแปลบนเครื่อง"
 }

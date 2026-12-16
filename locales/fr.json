@@ -344,5 +344,10 @@
   "Open Help → Update news to browse recent changes in your interface language.": "",
   "Check whether your model is installed, see download speed, and pause or resume a download.": "",
   "Try a compatible GGUF model before switching. Your original model stays available.": "",
-  "The HY model downloads on first use (about 1.13 GB). After that, you can translate offline.": ""
+  "The HY model downloads on first use (about 1.13 GB). After that, you can translate offline.": "",
+  "Request limit for this session": "Nombre maximal de requêtes pour cette session",
+  "Use this API for this session. Game text, including background translations, will be sent to the address above and may incur charges. The key is not saved.": "Cette API ne sera utilisée que pour cette session de jeu. Les textes du jeu, y compris ceux à prétraduire en arrière-plan, seront envoyés à l’adresse ci-dessus. Des frais peuvent s’appliquer. La clé ne sera pas enregistrée.",
+  "Verify model": "Vérifier le modèle",
+  "Browse reviewed models in settings. Existing models do not need another download.": "Consultez les modèles vérifiés dans les paramètres. Inutile de télécharger à nouveau ceux que vous avez déjà.",
+  "Optionally use a compatible API for one game session. Charges may apply. Regular launches still translate locally.": "Vous pouvez utiliser une API compatible pour cette session de jeu. Des frais peuvent s’appliquer. Au démarrage normal, la traduction reste locale."
 }

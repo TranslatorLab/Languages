@@ -344,5 +344,10 @@
   "Open Help → Update news to browse recent changes in your interface language.": "",
   "Check whether your model is installed, see download speed, and pause or resume a download.": "",
   "Try a compatible GGUF model before switching. Your original model stays available.": "",
-  "The HY model downloads on first use (about 1.13 GB). After that, you can translate offline.": ""
+  "The HY model downloads on first use (about 1.13 GB). After that, you can translate offline.": "",
+  "Request limit for this session": "Энэ сешний хүсэлтийн дээд тоо",
+  "Use this API for this session. Game text, including background translations, will be sent to the address above and may incur charges. The key is not saved.": "Энэ API-г зөвхөн тоглоомын энэ сешнд ашиглана. Тоглоомын бичвэрийг ард урьдчилан орчуулах хэсгийн хамт дээрх хаяг руу илгээнэ. Төлбөр гарч болзошгүй. Түлхүүрийг хадгалахгүй.",
+  "Verify model": "Загварыг баталгаажуулах",
+  "Browse reviewed models in settings. Existing models do not need another download.": "Шалгасан загваруудыг тохиргооноос харна уу. Байгаа загвараа дахин татах шаардлагагүй.",
+  "Optionally use a compatible API for one game session. Charges may apply. Regular launches still translate locally.": "Тоглоомын энэ сешнд тохирох API ашиглан орчуулж болно. Төлбөр гарч болзошгүй. Ердийн байдлаар эхлүүлэхэд төхөөрөмж дээрээ орчуулна."
 }
